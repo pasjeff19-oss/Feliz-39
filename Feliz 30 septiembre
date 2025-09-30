@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jumpscare</title>
+<style>
+  body{display:flex;align-items:center;justify-content:center;height:100vh;margin:0;background:#111;color:#fff;font-family:sans-serif}
+  a{background:#f33;color:#fff;padding:20px 30px;text-decoration:none;font-size:24px;border-radius:8px}
+  #scare{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#000;visibility:hidden;z-index:9999}
+  #scare img{max-width:100%;max-height:100%}
+</style>
+</head>
+<body>
+<a href="#" id="btn">Haz clic aquí</a>
+<div id="scare"><img src="https://i.imgur.com/wKfRrPO.jpg" alt="Scary"></div>
+
+<script>
+const btn=document.getElementById("btn");
+const scare=document.getElementById("scare");
+btn.addEventListener("click",()=>{
+  scare.style.visibility="visible";
+  const audio=new Audio("https://www.fesliyanstudios.com/play-mp3/4386"); // grito libre
+  audio.play();
+});
+</script>
+</body>
+</html>
